@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohsin Tutoring</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      background-color: #f9f9f9;
+    }
+    header {
+      background-color: #1e40af;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1581092795363-0e3e4c8d8c32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1200') no-repeat center center/cover;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+    }
+    .hero h2 {
+      font-size: 2.5em;
+    }
+    .section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .section h3 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2em;
+      color: #1e40af;
+    }
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+    }
+    .service {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 300px;
+      margin: 15px;
+      padding: 20px;
+      text-align: center;
+    }
+    .service h4 {
+      margin-top: 0;
+      color: #1e40af;
+    }
+    .contact-form {
+      max-width: 600px;
+      margin: auto;
+    }
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+    }
+    .contact-form button {
+      background-color: #1e40af;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+    .contact-form button:hover {
+      background-color: #2563eb;
+    }
+    footer {
+      background-color: #1e40af;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 50px;
+    }
+    @media (max-width: 768px) {
+      .services {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mohsin Tutoring</h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Achieve Your Academic Goals</h2>
+  </section>
+
+  <section id="services" class="section">
+    <h3>Our Services</h3>
+    <div class="services">
+      <div class="service">
+        <h4>Math Tutoring</h4>
+        <p>GCSE and A-Level Maths tutoring tailored to your pace and style.</p>
+      </div>
+      <div class="service">
+        <h4>Science Tutoring</h4>
+        <p>Biology and Chemistry lessons to help you ace exams with confidence.</p>
+      </div>
+      <div class="service">
+        <h4>Exam Preparation</h4>
+        <p>Targeted support for mock tests, past papers, and study strategies.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h3>About Me</h3>
+    <p style="text-align:center;">Hi, I’m Mohsin. I specialize in online tutoring for Maths, Biology, and Chemistry. I help students build confidence, improve grades, and reach their full potential. Lessons are personalized to your pace and learning style.</p>
+  </section>
+
+  <section id="contact" class="section">
+    <h3>Contact Me</h3>
+    <form class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Mohsin Tutoring. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+
